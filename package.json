@@ -1,0 +1,17 @@
+{
+  "name": "sechack2026-d3-force",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "github:push": "sh scripts/github-push.sh"
+  },
+  "dependencies": {
+    "d3": "^7.9.0"
+  },
+  "devDependencies": {
+    "vite": "^6.3.0"
+  }
+}
